@@ -1,0 +1,6 @@
+node_modules/
+.env
+auth_*.db
+ruweida.db
+sessions.db
+KILL
